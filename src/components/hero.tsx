@@ -44,8 +44,11 @@ const SOCIALS = [
   },
 ];
 
-export function Hero({ cvUrl: _cvUrl }: { cvUrl?: string | null } = {}) {
+export function Hero({ cvUrl }: { cvUrl?: string | null } = {}) {
   const [text, setText] = useState("");
+  const downloadHref = cvUrl
+    ? `/api/cv?v=${encodeURIComponent(cvUrl)}`
+    : "/api/cv";
 
   // Efek ketik lalu hapus, looping ke role berikutnya.
   useEffect(() => {
@@ -124,7 +127,7 @@ export function Hero({ cvUrl: _cvUrl }: { cvUrl?: string | null } = {}) {
         </Link>
 
         <a
-          href="/api/cv"
+          href={downloadHref}
           download="CV_Vincent_Bryan.pdf"
           className="inline-flex items-center gap-2 rounded-xl border border-line-strong bg-panel/60 px-5 py-3 font-mono text-xs sm:text-sm font-medium text-ink transition-all hover:border-acc hover:text-acc hover:shadow-md active:scale-[0.98]"
         >

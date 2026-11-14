@@ -226,6 +226,7 @@ export async function updateCvUrl(
     }
 
     revalidatePath("/");
+    revalidatePath("/api/cv");
     revalidatePath("/admin");
     revalidatePath("/admin/profile");
     return { ok: true };

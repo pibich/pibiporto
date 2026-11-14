@@ -28,6 +28,9 @@ export function CvSection({ cvUrl }: { cvUrl: string | null }) {
 
   const activeCvUrl = cvUrl || DEFAULT_CV_PATH;
   const isCustomCv = Boolean(cvUrl && cvUrl !== DEFAULT_CV_PATH);
+  const downloadHref = cvUrl
+    ? `/api/cv?v=${encodeURIComponent(cvUrl)}`
+    : "/api/cv";
 
   async function handleFileUpload(file: File | null) {
     if (!file) return;
@@ -166,7 +169,7 @@ export function CvSection({ cvUrl }: { cvUrl: string | null }) {
 
         <div className="flex flex-wrap items-center gap-2">
           <a
-            href="/api/cv"
+            href={downloadHref}
             download="CV_Vincent_Bryan.pdf"
             className="inline-flex items-center gap-1.5 rounded-lg border border-line-input bg-panel px-3 py-1.5 font-mono text-xs font-medium text-ink transition-colors hover:border-acc hover:text-acc"
           >
