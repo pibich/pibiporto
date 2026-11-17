@@ -39,6 +39,52 @@ const ICON_OVERRIDES: Record<string, string> = {
   vps: "linux",
   "mermaid.js": "mermaid",
   mermaid: "mermaid",
+  // Data Analyst & BI Tools (local SVG fallbacks for brands removed from Simple Icons CDN)
+  excel: "/icons/excel.svg",
+  "ms excel": "/icons/excel.svg",
+  "microsoft excel": "/icons/excel.svg",
+  microsoftexcel: "/icons/excel.svg",
+  spreadsheet: "googlesheets",
+  "google spreadsheet": "googlesheets",
+  "google sheets": "googlesheets",
+  tableau: "/icons/tableau.svg",
+  "tableau public": "/icons/tableau.svg",
+  "tableau desktop": "/icons/tableau.svg",
+  "power bi": "/icons/powerbi.svg",
+  powerbi: "/icons/powerbi.svg",
+  "ms power bi": "/icons/powerbi.svg",
+  "microsoft power bi": "/icons/powerbi.svg",
+  microsoftpowerbi: "/icons/powerbi.svg",
+  dbt: "/icons/dbt.svg",
+  "dbt core": "/icons/dbt.svg",
+  sql: "/icons/sql.svg",
+  "sql server": "/icons/sql.svg",
+  "microsoft sql server": "/icons/sql.svg",
+  mssql: "/icons/sql.svg",
+  matplotlib: "/icons/matplotlib.svg",
+  seaborn: "/icons/matplotlib.svg",
+  "data visualization": "/icons/matplotlib.svg",
+  "looker studio": "looker",
+  "google looker studio": "looker",
+  "google data studio": "looker",
+  bigquery: "googlebigquery",
+  "google bigquery": "googlebigquery",
+  colab: "googlecolab",
+  "google colab": "googlecolab",
+  "jupyter notebook": "jupyter",
+  "jupyter lab": "jupyter",
+  jupyterlab: "jupyter",
+  "scikit-learn": "scikitlearn",
+  sklearn: "scikitlearn",
+  airflow: "apacheairflow",
+  "apache airflow": "apacheairflow",
+  spark: "apachespark",
+  "apache spark": "apachespark",
+  pyspark: "apachespark",
+  superset: "apachesuperset",
+  "apache superset": "apachesuperset",
+  kafka: "apachekafka",
+  "apache kafka": "apachekafka",
 };
 
 // Simple Icons CDN memakai warna brand asli; beberapa brand nyaris hitam
@@ -56,6 +102,11 @@ const LIGHT_ICONS: Record<string, string> = {
   cursor: "e6edf3",
   githubcopilot: "e6edf3",
   markdown: "e6edf3",
+  pandas: "e6edf3",
+  numpy: "4dabcf",
+  sqlite: "38bdf8",
+  apachekafka: "e6edf3",
+  dbeaver: "a89984",
 };
 
 /** Slug ikon Simple Icons untuk sebuah nama tech, atau null bila tidak ada. */
@@ -101,12 +152,20 @@ export function techIconUrl(
   const explicit = iconSlug?.trim();
   if (explicit?.startsWith("/")) return explicit;
 
+  if (explicit) {
+    const mappedExplicit = ICON_OVERRIDES[explicit.toLowerCase()];
+    if (mappedExplicit?.startsWith("/")) return mappedExplicit;
+  }
+
   const mapped = ICON_OVERRIDES[name.trim().toLowerCase()];
   if (mapped?.startsWith("/")) return mapped;
 
   const slug = iconSlugFor(name, iconSlug);
   if (!slug) return null;
   if (slug.startsWith("/")) return slug;
+
+  const mappedSlug = ICON_OVERRIDES[slug.toLowerCase()];
+  if (mappedSlug?.startsWith("/")) return mappedSlug;
 
   const tint = color?.trim() || LIGHT_ICONS[slug];
   return tint
