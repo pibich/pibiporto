@@ -17,9 +17,9 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vincent Bryan — Web Developer · UI/UX Designer · Content Creator",
+  title: "Vincent Bryan — Fullstack Developer · UI/UX Designer · Data Analyst",
   description:
-    "Portofolio Vincent Bryan — website sederhana dan enak dipandang, fokus pada detail tampilan, kecepatan, dan pengalaman pengguna.",
+    "Portofolio Vincent Bryan — Fullstack Developer (React, Next.js, TypeScript, Supabase), UI/UX Designer (Figma), dan Data Analyst (Excel, Tableau, Python).",
 };
 
 export default function RootLayout({

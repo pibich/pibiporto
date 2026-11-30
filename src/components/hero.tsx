@@ -7,10 +7,9 @@ import { FiArrowDown, FiDownload, FiMail } from "react-icons/fi";
 import { SiGithub, SiWhatsapp, SiYoutube } from "react-icons/si";
 
 const ROLES = [
-  "Software Developer",
-  "Full Stack & Mobile",
-  "Frontend Engineer",
-  "Tech Enthusiast & Creator",
+  "Fullstack Developer",
+  "UI/UX Designer",
+  "Data Analyst",
 ];
 
 const SOCIALS = [
@@ -112,8 +111,9 @@ export function Hero({ cvUrl }: { cvUrl?: string | null } = {}) {
 
       {/* Bio excerpt */}
       <p className="mt-5 max-w-2xl text-base sm:text-lg leading-relaxed text-body">
-        Membangun antarmuka website dan aplikasi modern dengan fokus pada
-        performa, estetika minimalis, dan arsitektur kode yang rapi.
+        Mengembangkan aplikasi web fullstack modern, merancang antarmuka UI/UX
+        yang intuitif di Figma, serta mengolah dan memvisualisasikan data
+        menjadi insight yang terstruktur.
       </p>
 
       {/* Action Buttons */}

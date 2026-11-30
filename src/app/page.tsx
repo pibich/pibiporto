@@ -97,21 +97,31 @@ export default async function Home() {
 
             <div className="space-y-3.5 text-base sm:text-[16.5px] leading-relaxed text-prose text-pretty">
               <p>
-                Software Developer lulusan Teknik Informatika yang berfokus pada
-                pengembangan website modern dan aplikasi mobile. Terbiasa
-                menangani sisi frontend (React, Next.js, Tailwind CSS, React
-                Native) dan sisi backend (Laravel, REST API, PostgreSQL,
-                Supabase) untuk membangun solusi digital yang utuh dari hulu ke
-                hilir.
+                Lulusan S1 Teknik Informatika Universitas Multimedia Nusantara
+                yang berfokus sebagai{" "}
+                <strong className="font-semibold text-ink">
+                  Fullstack Developer
+                </strong>
+                ,{" "}
+                <strong className="font-semibold text-ink">
+                  UI/UX Designer
+                </strong>
+                , dan{" "}
+                <strong className="font-semibold text-ink">Data Analyst</strong>
+                . Terbiasa mengembangkan antarmuka web modern dan aplikasi
+                interaktif menggunakan React, Next.js, TypeScript, dan Tailwind
+                CSS dengan integrasi REST API serta BaaS (Supabase, Firebase).
               </p>
               <p>
-                Prinsip kerja saya memprioritaskan hasil yang maksimal dengan
-                pendekatan minimalis: antarmuka yang bersih, cepat, terstruktur,
-                dan intuitif saat digunakan oleh pengguna akhir.
+                Berpengalaman memimpin tim pengembangan dan merancang antarmuka
+                (UI/UX) pada proyek digitalisasi layanan publik. Selain
+                pengembangan aplikasi, saya menggunakan Figma untuk perancangan
+                produk serta Excel, Tableau, dan Python (Basic) untuk analisis
+                dan visualisasi data.
               </p>
               <p>
-                Di luar coding, saya aktif sebagai content creator di YouTube
-                lewat channel{" "}
+                Di luar pekerjaan teknis, saya aktif sebagai content creator di
+                YouTube lewat channel{" "}
                 <a
                   href="https://www.youtube.com/@pibichori"
                   target="_blank"
@@ -130,11 +140,11 @@ export default async function Home() {
             <div className="pt-2 flex flex-wrap gap-2.5">
               <span className="inline-flex items-center gap-1.5 rounded-lg border border-line-chip bg-panel px-3 py-1 font-mono text-xs text-muted">
                 <FiTerminal className="h-3.5 w-3.5 text-acc" />
-                <span>Teknik Informatika</span>
+                <span>Teknik Informatika • UMN</span>
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-lg border border-line-chip bg-panel px-3 py-1 font-mono text-xs text-muted">
                 <FiMapPin className="h-3.5 w-3.5 text-success" />
-                <span>Indonesia • Remote / On-site</span>
+                <span>Tangerang Selatan, Indonesia • Remote / On-site</span>
               </span>
             </div>
           </div>
